@@ -1,0 +1,209 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+:root {
+  --orange-500: hsl(25, 97%, 53%);
+  --white: hsl(0, 100%, 100%);
+  --gray-500: hsl(217, 12%, 63%);
+  --gray-900: hsl(213, 19%, 18%);
+  --gray-950: hsl(216, 12%, 8%);
+  --font-size-p: 15px;
+  --font-size-h1: 27px;
+  --weight-400: 400;
+  --weight-700: 700;
+}
+
+/* adding font family and background color */
+
+body {
+  font-family: Overpass;
+  background-color: black;
+}
+/* styling main and cnetring content */
+
+main {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.active-rating-container {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(var(--gray-900), var(--gray-950));
+  width: 90%;
+  padding: 25px;
+  border-radius: 1.5rem;
+}
+.rating-container {
+  position: absolute;
+  left: 50%;
+  top: -100%;
+  transform: translateX(-50%);
+  background: linear-gradient(var(--gray-900), var(--gray-950));
+  width: 90%;
+  padding: 25px;
+  border-radius: 1.5rem;
+  transition: all 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.img-star {
+  background-color: var(--gray-500);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 25px;
+}
+.content-rating h1 {
+  color: var(--white);
+  font-size: var(--font-size-h1);
+  font-weight: var(--weight-700);
+  margin: 0 0 15px;
+}
+
+.content-rating p {
+  color: var(--gray-500);
+  font-size: var(--font-size-p);
+  margin-bottom: 20px;
+  font-weight: var(--weight-400);
+  line-height: 24px;
+}
+
+.rating-numbers {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.numbers {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0 20px;
+}
+
+.numbers .number {
+  border: none;
+  background-color: var(--gray-900);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: var(--font-size-p);
+  font-weight: var(--weight-400);
+  display: grid;
+  place-content: center;
+  color: var(--white);
+}
+.submit {
+  width: 100%;
+}
+.submit-p {
+  text-align: center;
+  color: white;
+}
+.submit-btn {
+  background-color: var(--orange-500);
+  width: 100%;
+  border: none;
+  padding: 15px;
+  border-radius: 50px;
+  margin: 10px 0;
+  font-size: var(--font-size-p);
+  font-weight: var(--weight-400);
+  letter-spacing: 3px;
+}
+button {
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+button:not(.submit-btn):hover {
+  background-color: var(--orange-500);
+}
+
+button:not(.submit-btn):focus {
+  background-color: white;
+  color: black;
+}
+.submit-btn:hover {
+  background-color: white;
+}
+.thanks-container-active {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(var(--gray-900), var(--gray-950));
+  width: 90%;
+  padding: 25px;
+  border-radius: 1.5rem;
+  transition: all 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.thanks-container {
+  position: absolute;
+  left: 50%;
+  top: 200%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(var(--gray-900), var(--gray-950));
+  width: 90%;
+  padding: 25px;
+  border-radius: 1.5rem;
+}
+.img-sent {
+  width: 60%;
+  margin: 10px auto 30px;
+}
+
+.img-sent img {
+  width: 100%;
+  height: auto;
+}
+
+.content-thanks h2 {
+  background-color: var(--gray-900);
+  font-size: var(--font-size-p);
+  font-weight: var(--weight-400);
+  border-radius: 40px;
+  text-align: center;
+  width: fit-content;
+  margin: auto;
+  padding: 10px 20px;
+  color: var(--orange-500);
+  margin-bottom: 40px;
+}
+
+.content-thanks h1 {
+  color: var(--white);
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.content-thanks p {
+  text-align: center;
+  color: var(--gray-500);
+}
+@media (min-width: 1000px) {
+  .active-rating-container,
+  .thanks-container-active {
+    width: 24%;
+    padding: 40px;
+  }
+  .content-rating h1,
+  .content-thanks h1 {
+    font-size: 30px;
+  }
+  .content-rating p,
+  .content-thanks p {
+    font-size: 17px;
+  }
+  .content-thanks h2 {
+    font-size: 17px;
+    padding: 15px 30px;
+  }
+}
